@@ -581,6 +581,11 @@ footer {
   .lead { font-size: 17px; margin-bottom: 24px; }
   .phone-frame { max-width: 244px; }
 }
+.video-showcase { display: grid; grid-template-columns: minmax(0, 290px) minmax(0, 1fr); gap: 32px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
+.video-reel-card { margin: 0; }
+.video-reel-frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); background: #0b0f1a; aspect-ratio: 9 / 16; max-width: 290px; }
+.video-reel-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 720px) { .video-showcase { grid-template-columns: 1fr; gap: 22px; } .video-reel-frame { max-width: 300px; } }
 </style>
 </head>
 <body>
@@ -758,10 +763,18 @@ footer {
     <div class="wrap">
       <h2>Short-Form Video &amp; Editing</h2>
       <p class="sec-sub">Paced vertical editing, clean captions, audio leveling, and visual storytelling for Reels and Shorts.</p>
-      <div style="max-width:720px;border-top:2px solid var(--ink);padding-top:22px">
-        <h3>Active Editing Work</h3>
-        <p style="margin:0 0 12px;font-size:16px">Ongoing short-form video editing and visual packaging for an active client channel, alongside short-form gaming video editing.</p>
-        <a class="inline-link" href="mailto:armani@hamtek.dev">Email armani@hamtek.dev for sample cuts &rarr;</a>
+      <div class="video-showcase">
+        <figure class="video-reel-card">
+          <div class="video-reel-frame">
+            <video src="/media/hamtek-editing-showcase.mp4" poster="/media/hamtek-editing-showcase-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="HamTek short-form editing showcase reel"></video>
+          </div>
+          <figcaption style="margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--ink-400)">8s vertical editing reel &middot; 9:16 &middot; tap for sound</figcaption>
+        </figure>
+        <div style="max-width:640px">
+          <h3>Active Editing Work</h3>
+          <p style="margin:0 0 12px;font-size:16px">Ongoing short-form video editing and visual packaging for an active client channel, alongside short-form gaming video editing.</p>
+          <a class="inline-link" href="mailto:armani@hamtek.dev">Email armani@hamtek.dev for sample cuts &rarr;</a>
+        </div>
       </div>
     </div>
   </section>
