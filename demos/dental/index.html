@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Harborview Family Dental | Concept Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Harborview Family Dental (Concept Demo)",
+  "url": "https://hamtek.dev/",
+  "telephone": "+1-555-019-4400",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "200 Sample Harbor Ave",
+    "addressLocality": "Harborview",
+    "addressRegion": "XX",
+    "postalCode": "00000",
+    "addressCountry": "US"
+  },
+  "openingHours": "Mo-Th 08:00-17:00, Fr 08:00-14:00",
+  "availableLanguage": ["English", "Spanish"]
+}
+</script>
+<style>
+  :root {
+    --bg: #f7faf9;
+    --band: #e6efed;
+    --line: #c4d3d0;
+    --ink: #12343b;
+    --ink-deep: #0b2226;
+    --body: #1c2c30;
+    --muted: #45595e;
+    --cta: #9c562c;
+    --cta-hover: #7e4421;
+    --serif: "Newsreader", Georgia, serif;
+    --sans: "Plus Jakarta Sans", -apple-system, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--body); font-family: var(--sans); font-size: 16px; line-height: 1.65; padding-bottom: 68px; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
+  .wrap { width: min(1140px, 100% - 36px); margin: 0 auto; }
+
+  .demo-bar { background: var(--ink-deep); color: #d6e4e2; font-size: 0.78rem; padding: 7px 0; }
+  .demo-bar-in { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .demo-pill { display: inline-block; border: 1px solid rgba(255,255,255,0.4); padding: 1px 7px; font-weight: 600; font-size: 0.72rem; color: #fff; margin-right: 4px; }
+  .sample-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; background: #d6e4e2; color: var(--ink); padding: 2px 7px; vertical-align: middle; margin-left: 6px; }
+  .accept-badge { display: inline-block; border: 1.5px solid var(--ink); color: var(--ink); font-size: 0.8rem; font-weight: 700; padding: 4px 10px; margin-bottom: 14px; }
+
+  header { background: var(--bg); border-bottom: 1px solid var(--line); }
+  .head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; padding: 8px 0; }
+  .brand { font-family: var(--serif); font-size: 1.42rem; font-weight: 500; text-decoration: none; color: var(--ink); line-height: 1.1; }
+  .brand small { display: block; font-family: var(--sans); font-size: 0.74rem; color: var(--muted); font-weight: 400; margin-top: 2px; }
+  nav { display: flex; align-items: center; gap: 22px; font-size: 0.9375rem; }
+  nav a { text-decoration: none; color: var(--muted); min-height: 44px; display: inline-flex; align-items: center; }
+  nav a:hover { color: var(--ink); }
+  .head-cta { background: var(--cta); color: #fff !important; font-weight: 700; padding: 0 18px; white-space: nowrap; }
+  .head-cta:hover { background: var(--cta-hover); }
+
+  .hero { padding: 56px 0 54px; border-bottom: 1px solid var(--line); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 46px; align-items: center; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.4rem, 4.9vw, 3.9rem); line-height: 1.09; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 18px; max-width: 15ch; text-wrap: balance; }
+  .hero-lead { color: var(--muted); font-size: 1.05rem; max-width: 50ch; margin: 0 0 24px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; background: var(--cta); color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; border: 0; cursor: pointer; font-size: 1rem; }
+  .btn-primary:hover { background: var(--cta-hover); }
+  .btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; }
+  .hero-hours { margin: 16px 0 0; font-size: 0.9rem; color: var(--muted); }
+
+  .photo-card { position: relative; overflow: hidden; border: 1px solid var(--line); background: var(--band); }
+  .photo-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
+  .photo-card.portrait img { aspect-ratio: 4/5; }
+  .photo-chip { position: absolute; bottom: 10px; left: 10px; background: rgba(11,34,38,0.88); color: #fff; font-size: 0.74rem; font-weight: 600; padding: 3px 8px; }
+
+  .trust-bar { background: var(--band); border-bottom: 1px solid var(--line); padding: 24px 0; }
+  .trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .trust-grid strong { display: block; color: var(--ink); font-size: 0.95rem; }
+  .trust-grid span { color: var(--muted); font-size: 0.85rem; }
+
+  .sec { padding: 68px 0; }
+  .band { background: var(--band); border-bottom: 1px solid var(--line); }
+  h2.sec-h { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.8vw, 2.75rem); color: var(--ink); margin: 0 0 12px; }
+  .sec-lead { color: var(--muted); max-width: 58ch; margin: 0 0 34px; }
+
+  .steps-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; border-top: 2px solid var(--ink); padding-top: 24px; }
+  .step-num { font-family: var(--serif); font-size: 2rem; color: var(--ink); line-height: 1; margin: 0 0 8px; }
+  .steps-3 h3 { font-size: 1.05rem; margin: 0 0 6px; color: var(--ink); }
+  .steps-3 p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+  .srv-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 42px; }
+  .srv-col { border-top: 2px solid var(--ink); padding-top: 18px; }
+  .srv-col h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; color: var(--ink); margin: 0 0 12px; }
+  .srv-col ul { list-style: none; margin: 0; padding: 0; }
+  .srv-col li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 0.94rem; }
+  .srv-col li strong { display: block; color: var(--ink); margin-bottom: 2px; }
+  .srv-col li span { color: var(--muted); font-size: 0.88rem; }
+
+  .team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+  .doc-card { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 22px; align-items: start; border-top: 2px solid var(--ink); padding-top: 20px; }
+  .doc-card h3 { font-family: var(--serif); font-size: 1.5rem; font-weight: 500; color: var(--ink); margin: 0 0 4px; }
+  .doc-cred { font-size: 0.84rem; font-weight: 700; color: var(--muted); margin: 0 0 10px; }
+  .doc-card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+  .rev-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; border-top: 2px solid var(--ink); padding-top: 22px; }
+  .stars { color: var(--cta); font-size: 0.95rem; letter-spacing: 2px; display: block; margin-bottom: 6px; }
+  .rev-item blockquote { margin: 0 0 8px; font-size: 0.94rem; color: var(--body); }
+  .rev-item cite { font-style: normal; font-size: 0.84rem; color: var(--muted); font-weight: 600; }
+
+  .ins-list { list-style: none; padding: 0; margin: 0 0 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; border-top: 2px solid var(--ink); padding-top: 16px; }
+  .ins-list li { font-weight: 600; color: var(--ink); font-size: 0.95rem; }
+
+  .split-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+  .np-form { border-top: 2px solid var(--ink); padding-top: 20px; display: grid; gap: 14px; }
+  .field label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 4px; color: var(--ink); }
+  .field input, .field select { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid #8fa3a0; background: #fff; font-family: inherit; font-size: 1rem; color: var(--body); }
+  .field input::placeholder { color: #4e6267; opacity: 1; }
+  .phi-note { margin: 4px 0 0; font-size: 0.84rem; color: var(--ink); font-weight: 500; }
+  .form-note { margin: 4px 0 0; font-size: 0.85rem; color: var(--muted); }
+
+  .faq-list { border-top: 2px solid var(--ink); }
+  .faq-row { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .faq-row h3 { font-size: 1.02rem; margin: 0 0 4px; font-weight: 700; color: var(--ink); }
+  .faq-row p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+  footer { background: var(--ink-deep); color: #d6e4e2; padding: 52px 0 28px; }
+  .foot-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding-bottom: 30px; border-bottom: 1px solid rgba(255,255,255,0.16); }
+  .foot-top h2 { font-family: var(--serif); font-weight: 400; color: #fff; margin: 0 0 6px; max-width: 24ch; font-size: clamp(1.65rem, 3vw, 2.2rem); }
+  .foot-terms { margin: 0; font-size: 0.88rem; color: #b9ceca; }
+  .foot-bot { padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.86rem; color: #b9ceca; }
+  .foot-bot a { color: #fff; }
+
+  .mobile-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--ink-deep); display: none; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,0.16); }
+  .mobile-bar a { color: #fff; text-decoration: none; font-weight: 700; font-size: 0.9rem; min-height: 54px; display: flex; align-items: center; justify-content: center; border-right: 1px solid rgba(255,255,255,0.14); }
+  .mobile-bar a:last-child { border-right: 0; background: var(--cta); }
+
+  @media (min-width: 841px) { body { padding-bottom: 0; } }
+  @media (max-width: 840px) {
+    .hero { padding: 34px 0 40px; }
+    .hero-grid, .trust-grid, .steps-3, .srv-3, .team-grid, .doc-card, .rev-grid, .split-2 { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .doc-card .photo-card { max-width: 220px; }
+    .sec { padding: 50px 0; }
+    nav .hide-sm { display: none; }
+    .mobile-bar { display: grid; }
+  }
+</style>
+</head>
+<body>
+<div class="demo-bar">
+  <div class="wrap demo-bar-in">
+    <span><span class="demo-pill">Concept demo</span> Dental / Medical boutique ($300 intro site, then $499)</span>
+    <span>Non-PHI callback form · Sample clinic details &amp; photos</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="brand" href="#top">Harborview Family Dental<small>General, Cosmetic &amp; Urgent Care</small></a>
+    <nav aria-label="Primary">
+      <a class="hide-sm" href="#visit">First Visit</a>
+      <a class="hide-sm" href="#services">Services</a>
+      <a class="hide-sm" href="#insurance">Insurance</a>
+      <a class="head-cta" href="#book">Book visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="accept-badge">Accepting new patients</span>
+        <h1>Calm dental care with no surprises.</h1>
+        <p class="hero-lead">Gentle preventive checkups, cosmetic care, and same-day urgent visits. Clear answers on insurance, timing, and cost before treatment starts.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="#book">Request a visit</a>
+          <a class="btn-secondary" href="tel:+15550194400">Call (555) 019-4400</a>
+        </div>
+        <p class="hero-hours">Mon to Thu 8:00 AM to 5:00 PM · Fri 8:00 AM to 2:00 PM · English &amp; Spanish</p>
+      </div>
+      <div class="photo-card">
+        <img src="assets/t3_dental_hero.jpg" alt="Calm modern dental clinic reception with warm oak wood and greenery">
+        <span class="photo-chip">Sample photo</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="wrap trust-grid">
+      <div><strong>15+ Years Local Care <span class="sample-pill">Sample</span></strong><span>Board-licensed DDS &amp; DMD team</span></div>
+      <div><strong>Most PPOs Accepted <span class="sample-pill">Sample</span></strong><span>Benefits checked before your visit</span></div>
+      <div><strong>Monthly Financing <span class="sample-pill">Sample</span></strong><span>Clear plans available on request</span></div>
+      <div><strong>Same-Day Emergencies</strong><span>Reserved urgent appointment slots</span></div>
+    </div>
+  </div>
+
+  <section id="visit" class="sec">
+    <div class="wrap">
+      <h2 class="sec-h">What to expect on your first visit</h2>
+      <p class="sec-lead">Three plain steps so anxious or first-time patients feel comfortable before walking in.</p>
+      <div class="steps-3">
+        <div>
+          <p class="step-num">01</p>
+          <h3>Quick scheduling call</h3>
+          <p>Share your preferred day and insurance plan. No long online portal needed just to request an opening.</p>
+        </div>
+        <div>
+          <p class="step-num">02</p>
+          <h3>Exam &amp; unhurried answers</h3>
+          <p>Gentle checkup, digital X-rays as needed, and plain-language explanations with zero pressure.</p>
+        </div>
+        <div>
+          <p class="step-num">03</p>
+          <h3>Clear written plan</h3>
+          <p>Any recommended care comes with estimated out-of-pocket costs reviewed before you schedule follow-ups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="sec band">
+    <div class="wrap">
+      <h2 class="sec-h">Dental services</h2>
+      <p class="sec-lead">Plain-language care grouped so patients quickly find what they need.</p>
+      <div class="srv-3">
+        <div class="srv-col">
+          <h3>General Care</h3>
+          <ul>
+            <li><strong>Cleanings &amp; Exams</strong><span>Thorough checkups to prevent issues early.</span></li>
+            <li><strong>Digital X-Rays</strong><span>Low-dose scans reviewed right beside you.</span></li>
+            <li><strong>Fillings &amp; Crowns</strong><span>Tooth-colored repairs built to match your bite.</span></li>
+          </ul>
+        </div>
+        <div class="srv-col">
+          <h3>Cosmetic</h3>
+          <ul>
+            <li><strong>Porcelain Veneers</strong><span>Natural thin shells for chips, gaps, and shade.</span></li>
+            <li><strong>Clear Aligners</strong><span>Removable trays for discreet straightening.</span></li>
+            <li><strong>Teeth Whitening</strong><span>Supervised brightening safe for enamel.</span></li>
+          </ul>
+        </div>
+        <div class="srv-col">
+          <h3>Same-Day Urgent</h3>
+          <ul>
+            <li><strong>Chipped or Broken Teeth</strong><span>Fast stabilization and natural repair.</span></li>
+            <li><strong>Sudden Toothaches</strong><span>Same-day relief and clear diagnosis.</span></li>
+            <li><strong>Lost Crowns or Fillings</strong><span>Prompt re-cementing or protective cover.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="sec-h">Meet the doctors <span class="sample-pill">Sample</span></h2>
+      <p class="sec-lead">Experienced clinicians who take time to explain every option calmly.</p>
+      <div class="team-grid">
+        <div class="doc-card">
+          <div class="photo-card portrait">
+            <img src="assets/t3_doc_1.jpg" alt="Portrait of Dr. Hannah Brooks in dark teal scrubs">
+            <span class="photo-chip">Sample photo</span>
+          </div>
+          <div>
+            <h3>Dr. Hannah Brooks, DDS</h3>
+            <p class="doc-cred">General &amp; Cosmetic Dentistry · 12 years practice</p>
+            <p>Focuses on preventive family care, natural porcelain restorations, and helping nervous patients feel completely at ease.</p>
+          </div>
+        </div>
+        <div class="doc-card">
+          <div class="photo-card portrait">
+            <img src="assets/t3_doc_2.jpg" alt="Portrait of Dr. David Chen in white clinical coat">
+            <span class="photo-chip">Sample photo</span>
+          </div>
+          <div>
+            <h3>Dr. David Chen, DMD</h3>
+            <p class="doc-cred">Restorative &amp; Urgent Care · English &amp; Spanish</p>
+            <p>Specializes in crowns, gentle root canals, and same-day emergency visits with clear step-by-step explanations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band">
+    <div class="wrap">
+      <h2 class="sec-h">Patient reviews <span class="sample-pill">Sample</span></h2>
+      <div class="rev-grid">
+        <div class="rev-item">
+          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>"First dentist office where every cost was written down clearly before anything started. Zero pressure."</blockquote>
+          <cite>Rachel G. · Google Review (Sample)</cite>
+        </div>
+        <div class="rev-item">
+          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>"They got me in the same afternoon for a cracked crown and walked me through each step calmly."</blockquote>
+          <cite>Thomas W. · Google Review (Sample)</cite>
+        </div>
+        <div class="rev-item">
+          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>"Warm front desk, spotless rooms, and truly gentle cleanings for our whole family."</blockquote>
+          <cite>Maya S. · Google Review (Sample)</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insurance" class="sec">
+    <div class="wrap split-2">
+      <div>
+        <h2 class="sec-h">Insurance &amp; financing</h2>
+        <p class="sec-lead" style="margin-bottom:18px">We file claims directly with most major PPO dental plans and review your expected portion before treatment.</p>
+        <ul class="ins-list">
+          <li>Delta Dental (Sample)</li>
+          <li>Cigna PPO (Sample)</li>
+          <li>MetLife (Sample)</li>
+          <li>Aetna (Sample)</li>
+          <li>BlueCross BlueShield (Sample)</li>
+          <li>Guardian (Sample)</li>
+        </ul>
+        <p style="margin:0;color:var(--muted);font-size:0.93rem;">No insurance? Ask about straightforward monthly financing and our simple annual preventive plan. Ground-floor accessible entrance at 200 Sample Harbor Ave.</p>
+      </div>
+      <div id="book">
+        <h2 class="sec-h">New-patient callback</h2>
+        <form class="np-form" id="npForm" novalidate>
+          <div class="field">
+            <label for="np-name">Your name *</label>
+            <input id="np-name" name="name" type="text" required placeholder="Full name">
+          </div>
+          <div class="field">
+            <label for="np-phone">Phone number *</label>
+            <input id="np-phone" name="phone" type="tel" required placeholder="(555) 000-0000">
+          </div>
+          <div class="field">
+            <label for="np-reason">Reason for visit</label>
+            <select id="np-reason" name="reason">
+              <option>New-patient checkup &amp; cleaning</option>
+              <option>Cosmetic consultation</option>
+              <option>Same-day urgent visit</option>
+            </select>
+          </div>
+          <button class="btn-primary" type="submit">Request callback</button>
+          <p id="np-err" role="alert" style="margin:0;color:#8c2d19;font-size:0.86rem;font-weight:600;display:none;"></p>
+          <p class="phi-note">Do not include medical history or protected health info in this form.</p>
+          <p class="form-note" id="np-status">We call back within 1 business day.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band">
+    <div class="wrap">
+      <h2 class="sec-h">Patient questions</h2>
+      <div class="faq-list">
+        <div class="faq-row">
+          <h3>Do you accept my dental insurance?</h3>
+          <p>We work with most major PPO plans and check your benefits before your appointment so there are no billing surprises.</p>
+        </div>
+        <div class="faq-row">
+          <h3>How much will my first visit cost?</h3>
+          <p>Call our front desk with your plan name for an upfront estimate. Without insurance, we share exact self-pay exam fees before you book.</p>
+        </div>
+        <div class="faq-row">
+          <h3>What if I feel anxious about dental visits?</h3>
+          <p>Let us know when booking. We schedule unhurried appointments, explain every step first, and pause anytime you raise a hand.</p>
+        </div>
+        <div class="faq-row">
+          <h3>What is your cancellation policy?</h3>
+          <p>Please give us 24 hours notice to move or cancel an appointment so we can open the time for urgent patients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h2>Want this for your business? $0 until you approve the preview.</h2>
+        <p class="foot-terms">$300 intro site (first 3 clients, then $499) · 1 revision round · optional $39/mo care.</p>
+      </div>
+      <a class="btn-primary" href="https://hamtek.dev/#contact">Get a free preview</a>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Harborview Family Dental (Concept Demo) · 200 Sample Harbor Ave · (555) 019-4400 · Mon-Thu 8 AM-5 PM, Fri 8 AM-2 PM · <a href="https://maps.google.com/?q=200+Sample+Harbor+Ave" target="_blank" rel="noopener">Directions</a> · No PHI collected</span>
+      <span>Built by <a href="https://hamtek.dev/">HamTek</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick patient actions">
+  <a href="tel:+15550194400">Call</a>
+  <a href="sms:+15550194400">Text</a>
+  <a href="#book">Book visit</a>
+</div>
+<script>
+  document.getElementById('npForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const n = document.getElementById('np-name').value.trim();
+    const p = document.getElementById('np-phone').value.trim();
+    const err = document.getElementById('np-err');
+    const st = document.getElementById('np-status');
+    if (!n || !p) {
+      err.textContent = 'Please enter both your name and phone number so we can call you back.';
+      err.style.display = 'block';
+      return;
+    }
+    err.style.display = 'none';
+    st.textContent = 'Demo form only. Live forms send a callback alert with zero medical details stored.';
+  });
+</script>
+</body>
+</html>

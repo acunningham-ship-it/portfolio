@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Atelier Nine Hair &amp; Color | Concept Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf7f2;
+    --band: #efe9e0;
+    --line: #cfc5b8;
+    --ink: #1e1916;
+    --ink-deep: #14100d;
+    --muted: #564c45;
+    --cta: #9b4238;
+    --cta-hover: #7d342c;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "DM Sans", -apple-system, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.65; padding-bottom: 68px; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  a:focus-visible, input:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
+  .wrap { width: min(1140px, 100% - 36px); margin: 0 auto; }
+
+  .demo-bar { background: var(--ink-deep); color: #e2dad0; font-size: 0.78rem; padding: 7px 0; }
+  .demo-bar-in { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .demo-pill { display: inline-block; border: 1px solid rgba(255,255,255,0.4); padding: 1px 7px; font-weight: 600; font-size: 0.72rem; color: #fff; margin-right: 4px; }
+  .sample-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; background: #e3dace; color: var(--ink); padding: 2px 7px; vertical-align: middle; margin-left: 6px; }
+
+  header { background: var(--bg); border-bottom: 1px solid var(--line); }
+  .head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 70px; padding: 8px 0; }
+  .brand { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; text-decoration: none; line-height: 1.05; color: var(--ink); }
+  .brand small { display: block; font-family: var(--sans); font-size: 0.74rem; color: var(--muted); font-weight: 500; }
+  nav { display: flex; align-items: center; gap: 22px; font-size: 0.9375rem; }
+  nav a { text-decoration: none; color: var(--muted); min-height: 44px; display: inline-flex; align-items: center; }
+  nav a:hover { color: var(--ink); }
+  .head-cta { background: var(--cta); color: #fff !important; font-weight: 700; padding: 0 20px; white-space: nowrap; }
+  .head-cta:hover { background: var(--cta-hover); }
+
+  .hero { padding: 0; border-bottom: 1px solid var(--line); position: relative; background: #1e1916; color: #fff; min-height: 540px; display: flex; align-items: flex-end; }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,16,13,0.18) 0%, rgba(20,16,13,0.45) 58%, rgba(20,16,13,0.55) 100%); }
+  .hero-in { position: relative; z-index: 2; padding: 72px 0 54px; }
+  .hero-copy { max-width: 580px; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
+  h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 5.6vw, 4.45rem); line-height: 1.03; letter-spacing: -0.02em; margin: 0 0 16px; max-width: 13ch; text-wrap: balance; color: #fff; }
+  h1 em { font-style: italic; }
+  .hero-lead { color: #f2ebe2; font-size: 1.06rem; max-width: 48ch; margin: 0 0 24px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; background: var(--cta); color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; }
+  .btn-primary:hover { background: var(--cta-hover); }
+  .btn-line { display: inline-flex; align-items: center; min-height: 52px; padding: 0 4px; border-bottom: 1.5px solid var(--ink); text-decoration: none; font-weight: 600; white-space: nowrap; }
+  .hero .btn-line { color: #fff; border-bottom-color: #fff; }
+  .hero-contact { margin: 12px 0 0; font-size: 0.94rem; color: #f2ebe2; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+  .hero-contact a { font-weight: 600; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.7); white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; }
+  .hero-chip { position: absolute; top: 14px; right: 18px; z-index: 2; background: rgba(20,16,13,0.88); color: #fff; font-size: 0.74rem; font-weight: 600; padding: 3px 9px; }
+
+  .photo-card { position: relative; overflow: hidden; background: var(--band); }
+  .hero-photo { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+  .photo-chip { position: absolute; bottom: 12px; left: 12px; background: rgba(20,16,13,0.88); color: #fff; font-size: 0.74rem; font-weight: 600; padding: 3px 9px; }
+
+  .rev-strip { background: var(--band); border-bottom: 1px solid var(--line); padding: 28px 0; }
+  .rev-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .stars { color: var(--cta); font-size: 0.95rem; letter-spacing: 2px; display: block; margin-bottom: 4px; }
+  .rev-slot p { margin: 0 0 4px; font-size: 0.94rem; color: var(--ink); }
+  .rev-slot span { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+
+  .sec { padding: 72px 0; }
+  .band { background: var(--band); border-bottom: 1px solid var(--line); }
+  h2.sec-h { font-family: var(--serif); font-weight: 600; font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.06; margin: 0 0 12px; }
+  .sec-lead { color: var(--muted); max-width: 58ch; margin: 0 0 36px; }
+
+  .menu-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 44px; }
+  .menu-col { border-top: 2px solid var(--ink); padding-top: 18px; }
+  .menu-col h3 { font-family: var(--serif); font-size: 1.75rem; font-weight: 500; margin: 0 0 12px; }
+  .price-row { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+  .price-row span:last-child { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+  .ba-wrap { max-width: 820px; }
+  .ba-stage { position: relative; aspect-ratio: 16/10; overflow: hidden; border: 1px solid var(--line); background: #2b2420; }
+  .ba-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ba-after-wrap { position: absolute; inset: 0; clip-path: inset(0 50% 0 0); }
+  .ba-chip { position: absolute; bottom: 14px; background: #1e1916; color: #fff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; padding: 5px 10px; z-index: 2; }
+  .ba-chip.left { left: 14px; }
+  .ba-chip.right { right: 14px; }
+  .ba-divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: #fff; pointer-events: none; z-index: 3; }
+  .ba-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 2px solid var(--ink); color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; pointer-events: none; z-index: 4; box-shadow: 0 2px 10px rgba(0,0,0,0.28); }
+  .ba-range { width: 100%; height: 44px; margin: 8px 0 4px; accent-color: var(--ink); cursor: ew-resize; }
+  .ba-note { margin: 0; font-size: 0.86rem; color: var(--muted); }
+
+  .pkg-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+  .pkg { border-top: 2px solid var(--ink); padding: 24px; display: flex; flex-direction: column; }
+  .pkg.featured { background: var(--ink); color: var(--bg); padding: 24px; border-top: 2px solid var(--ink); }
+  .pkg-tag { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #f6dcd8; margin-bottom: 6px; display: block; min-height: 20px; line-height: 20px; }
+  .pkg h3 { font-family: var(--serif); font-size: 1.85rem; margin: 0 0 6px; font-weight: 500; }
+  .pkg-price { font-size: 1.45rem; font-weight: 700; margin: 0 0 10px; font-variant-numeric: tabular-nums; }
+  .pkg p { margin: 0 0 20px; color: var(--muted); font-size: 0.94rem; flex: 1; }
+  .pkg.featured p { color: #e2dad0; }
+  .btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 700; align-self: flex-start; }
+
+  .founder-grid { display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); gap: 52px; align-items: center; }
+  .founder-photo { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+
+  .ig-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .ig-tile { position: relative; overflow: hidden; background: var(--band); }
+  .ig-tile img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; }
+
+  .book-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+  .map-box { border: 1px solid var(--line); background: #fff; overflow: hidden; }
+  .map-img-wrap { position: relative; }
+  .map-img-wrap img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .map-body { padding: 20px 22px; }
+  .map-body h3 { font-family: var(--serif); font-size: 1.55rem; margin: 0 0 6px; font-weight: 500; }
+  .map-body p { margin: 0 0 12px; color: var(--muted); font-size: 0.94rem; }
+  .embed-box { border: 1.5px solid var(--ink); background: #fff; padding: 20px; margin-top: 18px; }
+  .embed-box h3 { font-size: 0.95rem; margin: 0 0 10px; font-weight: 700; }
+  .slot-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .slot-btn { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-family: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+  .slot-btn:hover { border-color: var(--ink); }
+  .embed-note { margin: 10px 0 0; font-size: 0.8rem; color: var(--muted); }
+
+  .gift-strip { background: var(--bg); color: var(--ink); padding: 36px 0; border-top: 2px solid var(--ink); }
+  .gift-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; }
+  .gift-in h2 { font-family: var(--serif); font-size: 1.85rem; font-weight: 500; margin: 0 0 4px; color: var(--ink); }
+  .gift-in p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+  footer { background: var(--ink-deep); color: #e2dad0; padding: 54px 0 28px; }
+  .foot-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding-bottom: 30px; border-bottom: 1px solid rgba(255,255,255,0.16); }
+  .foot-top h2 { font-family: var(--serif); color: #fff; margin: 0 0 6px; max-width: 24ch; font-size: clamp(1.7rem, 3.1vw, 2.3rem); font-weight: 500; }
+  .foot-terms { margin: 0; font-size: 0.88rem; color: #cbc1b6; }
+  .foot-bot { padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.86rem; color: #cbc1b6; }
+  .foot-bot a { color: #fff; }
+
+  .mobile-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--ink-deep); display: none; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,0.16); }
+  .mobile-bar a { color: #fff; text-decoration: none; font-weight: 700; font-size: 0.9rem; min-height: 54px; display: flex; align-items: center; justify-content: center; border-right: 1px solid rgba(255,255,255,0.14); }
+  .mobile-bar a:last-child { border-right: 0; background: var(--cta); }
+
+  @media (min-width: 841px) { body { padding-bottom: 0; } }
+  @media (max-width: 840px) {
+    .demo-bar-meta { display: none; }
+    .hero { min-height: 470px; }
+    .hero-in { padding: 48px 0 36px; }
+    .rev-grid, .menu-cols, .pkg-grid, .founder-grid, .book-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+    .ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .sec { padding: 52px 0; }
+    nav .hide-sm { display: none; }
+    .mobile-bar { display: grid; }
+  }
+</style>
+</head>
+<body>
+<div class="demo-bar">
+  <div class="wrap demo-bar-in">
+    <span><span class="demo-pill">Concept demo</span> Salon ($300 intro / $499 redesign)</span>
+    <span class="demo-bar-meta">Adapts to Interior/Exterior/Ceramic menus · Sample photos &amp; reviews</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="brand" href="#top">Atelier Nine<small>Hair &amp; Color Studio</small></a>
+    <nav aria-label="Primary">
+      <a class="hide-sm" href="#menu">Prices</a>
+      <a class="hide-sm" href="#results">Results</a>
+      <a class="hide-sm" href="#packages">Packages</a>
+      <a class="head-cta" href="#book">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-bg" src="assets/t2_salon_hero.jpg" alt="Sunlit boutique hair salon with oak chairs and arched mirrors">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <span class="hero-chip">Sample photo</span>
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <h1>Leave looking like <em>you</em>, only lighter.</h1>
+        <p class="hero-lead">Clear prices, unhurried appointments, and natural dimensional color built for how your hair actually grows out.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="#book">Book an appointment</a>
+          <a class="btn-line" href="#menu">See price menu</a>
+        </div>
+        <p class="hero-contact"><a href="tel:+15550193300">Call (555) 019-3300</a><a href="sms:+15550193300">Text the studio</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rev-strip">
+    <div class="wrap rev-grid">
+      <div class="rev-slot">
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p>"My blonde grew out softly for four full months with zero harsh line."</p>
+        <span>Hannah M. · Google Review (Sample)</span>
+      </div>
+      <div class="rev-slot">
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p>"Clear starting prices online and zero surprise add-ons at checkout."</p>
+        <span>Claire B. · Google Review (Sample)</span>
+      </div>
+      <div class="rev-slot">
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p>"Calm studio, warm team, and the first haircut that falls into place on its own."</p>
+        <span>Sofia L. · Google Review (Sample)</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="menu" class="sec">
+    <div class="wrap">
+      <h2 class="sec-h">Service menu</h2>
+      <p class="sec-lead">Every service grouped cleanly with starting prices so guests book with confidence.</p>
+      <div class="menu-cols">
+        <div class="menu-col">
+          <h3>Haircuts</h3>
+          <div class="price-row"><span>Signature Cut &amp; Finish</span><span>$75</span></div>
+          <div class="price-row"><span>Dry Curl Shaping</span><span>$95</span></div>
+          <div class="price-row"><span>Fringe / Clean-Up</span><span>$25</span></div>
+        </div>
+        <div class="menu-col">
+          <h3>Color</h3>
+          <div class="price-row"><span>Root Retouch &amp; Gloss</span><span>$125</span></div>
+          <div class="price-row"><span>Partial Lived-In Foil</span><span>$185</span></div>
+          <div class="price-row"><span>Full Dimensional Color</span><span>$240</span></div>
+        </div>
+        <div class="menu-col">
+          <h3>Treatments</h3>
+          <div class="price-row"><span>Bond Repair Mask</span><span>$40</span></div>
+          <div class="price-row"><span>Scalp Reset Ritual</span><span>$55</span></div>
+          <div class="price-row"><span>Blowout Styling</span><span>$60</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="sec band">
+    <div class="wrap ba-wrap">
+      <h2 class="sec-h">Before &amp; after <span class="sample-pill">Sample photos</span></h2>
+      <p class="sec-lead">Drag the slider to compare a brassy grow-out with soft dimensional honey-blonde balayage.</p>
+      <div class="ba-stage">
+        <img class="ba-img" src="assets/t2_ba_before.jpg" alt="Hair before balayage treatment">
+        <div class="ba-after-wrap" id="baAfter">
+          <img class="ba-img" src="assets/t2_ba_after.jpg" alt="Hair after honey-blonde balayage treatment">
+        </div>
+        <span class="ba-chip left">AFTER</span>
+        <span class="ba-chip right">BEFORE</span>
+        <div class="ba-divider" id="baLine"></div>
+        <div class="ba-handle" id="baHandle" aria-hidden="true">&lt;&gt;</div>
+      </div>
+      <label for="baRange" class="ba-note" style="display:block;margin-top:8px;">Slide to compare before and after</label>
+      <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50">
+    </div>
+  </section>
+
+  <section id="packages" class="sec">
+    <div class="wrap">
+      <h2 class="sec-h">Seasonal packages</h2>
+      <p class="sec-lead">Three clear bundles built for predictable timing and easy upkeep.</p>
+      <div class="pkg-grid">
+        <div class="pkg">
+          <span class="pkg-tag" aria-hidden="true">&nbsp;</span>
+          <h3>Essential</h3>
+          <p class="pkg-price">$110</p>
+          <p>Precision haircut, scalp wash, bond treatment, and natural finish for routine maintenance.</p>
+          <a class="btn-outline" href="#book">Reserve Essential</a>
+        </div>
+        <div class="pkg featured">
+          <span class="pkg-tag">Most booked</span>
+          <h3>Signature Color</h3>
+          <p class="pkg-price">$235</p>
+          <p>Custom partial dimensional color, gloss toner, trim, and styled finish built for soft grow-out.</p>
+          <a class="btn-primary" href="#book">Reserve Signature</a>
+        </div>
+        <div class="pkg">
+          <span class="pkg-tag" aria-hidden="true">&nbsp;</span>
+          <h3>Full Reset</h3>
+          <p class="pkg-price">$295</p>
+          <p>Full color refresh, deep repair mask, custom haircut, and take-home care guidance.</p>
+          <a class="btn-outline" href="#book">Reserve Full Reset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band">
+    <div class="wrap founder-grid">
+      <div class="photo-card">
+        <img class="founder-photo" src="assets/t2_founder.jpg" alt="Studio founder smiling in natural daylight">
+        <span class="photo-chip">Sample photo</span>
+      </div>
+      <div>
+        <h2 class="sec-h">Built by stylists, not a franchise clock <span class="sample-pill">Sample</span></h2>
+        <p class="sec-lead" style="margin-bottom:16px">Founder Elena Morales opened Atelier Nine after twelve years behind the chair to give guests quiet, one-on-one time without overlapping double-bookings or surprise formulas.</p>
+        <p style="margin:0;color:var(--muted);">Every visit starts with a five-minute consultation covering maintenance rhythm, hair history, and total cost before we mix a single bowl.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="sec-h">From the chair <span class="sample-pill">Sample photos</span></h2>
+      <p class="sec-lead">Follow <strong>@ateliernine.studio</strong> for recent color work, studio mornings, and open chair alerts.</p>
+      <div class="ig-grid">
+        <div class="ig-tile"><img src="assets/t2_ig_1.jpg" alt="Amber glass haircare bottles on travertine tray"></div>
+        <div class="ig-tile"><img src="assets/t2_ig_2.jpg" alt="Oak salon styling chair and arched mirror"></div>
+        <div class="ig-tile"><img src="assets/t2_ig_3.jpg" alt="Soft dimensional brunette waves close-up"></div>
+        <div class="ig-tile"><img src="assets/t2_ig_4.jpg" alt="Ceramic vase with eucalyptus beside brass styling shears on stone shelf"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="sec band">
+    <div class="wrap book-grid">
+      <div>
+        <h2 class="sec-h">Book or text the studio</h2>
+        <p style="margin:0 0 14px;color:var(--muted);">Reserve through Square, Vagaro, or Booksy below, or call and text directly for color consultations.</p>
+        <p style="margin:0 0 18px;color:var(--ink);"><strong>Tue to Sat:</strong> 9:30 AM to 6:30 PM · <strong>Sun &amp; Mon:</strong> Closed</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="tel:+15550193300">Call (555) 019-3300</a>
+          <a class="btn-line" href="sms:+15550193300">Text to book</a>
+        </div>
+        <div class="embed-box">
+          <h3>Online booking <span class="sample-pill">Sample embed</span></h3>
+          <div style="font-size:0.9rem;color:var(--muted);">Signature Color · Next available openings:</div>
+          <div class="slot-row">
+            <button class="slot-btn" type="button" onclick="document.getElementById('bkMsg').textContent='Sample slot selected (Thu 11:00 AM). Live builds embed Square, Vagaro, or Booksy.'">Thu 11:00 AM</button>
+            <button class="slot-btn" type="button" onclick="document.getElementById('bkMsg').textContent='Sample slot selected (Fri 2:30 PM). Live builds embed Square, Vagaro, or Booksy.'">Fri 2:30 PM</button>
+            <button class="slot-btn" type="button" onclick="document.getElementById('bkMsg').textContent='Sample slot selected (Sat 10:00 AM). Live builds embed Square, Vagaro, or Booksy.'">Sat 10:00 AM</button>
+          </div>
+          <p class="embed-note" id="bkMsg">Square / Vagaro / Booksy embed slot (demo).</p>
+        </div>
+      </div>
+      <div class="map-box">
+        <div class="map-img-wrap">
+          <img src="assets/t2_map_sample.jpg" alt="Sample studio neighborhood map">
+          <span class="photo-chip">Sample map</span>
+        </div>
+        <div class="map-body">
+          <h3>Find us &amp; park easily</h3>
+          <p>100 Sample Studio Way, Suite B<br>Free surface lot directly behind the building off Oak St. Ground-level entrance.</p>
+          <a class="btn-line" href="https://maps.google.com/?q=100+Sample+Studio+Way" target="_blank" rel="noopener">Open directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gift-strip">
+    <div class="wrap gift-in">
+      <div>
+        <h2>Give a quiet morning at Atelier Nine</h2>
+        <p>Digital and printed gift cards available in any amount for cuts, color, and seasonal packages.</p>
+      </div>
+      <a class="btn-primary" href="sms:+15550193300?body=Gift%20card%20inquiry">Text to order a gift card</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h2>Want this for your business? $0 until you approve the preview.</h2>
+        <p class="foot-terms">$300 intro site (first 3 clients, then $499) or $499 Wix/Squarespace redesign · 1 revision round · optional $39/mo care.</p>
+      </div>
+      <a class="btn-primary" href="https://hamtek.dev/#contact">Get a free preview</a>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Atelier Nine (Concept Demo) · 100 Sample Studio Way · (555) 019-3300</span>
+      <span>Built by <a href="https://hamtek.dev/">HamTek</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick booking">
+  <a href="tel:+15550193300">Call</a>
+  <a href="sms:+15550193300">Text</a>
+  <a href="#book">Book now</a>
+</div>
+
+<script>
+  const r = document.getElementById('baRange');
+  const after = document.getElementById('baAfter');
+  const line = document.getElementById('baLine');
+  const handle = document.getElementById('baHandle');
+  r.addEventListener('input', () => {
+    const v = Number(r.value);
+    after.style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+    line.style.left = v + '%';
+    handle.style.left = v + '%';
+  });
+</script>
+</body>
+</html>
