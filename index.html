@@ -581,11 +581,15 @@ footer {
   .lead { font-size: 17px; margin-bottom: 24px; }
   .phone-frame { max-width: 244px; }
 }
-.video-showcase { display: grid; grid-template-columns: minmax(0, 290px) minmax(0, 1fr); gap: 32px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
+.video-showcase { display: grid; grid-template-columns: minmax(0, 564px) minmax(0, 1fr); gap: 32px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
+.video-reels-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
 .video-reel-card { margin: 0; }
-.video-reel-frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--ink); aspect-ratio: 9 / 16; max-width: 290px; }
+.video-reel-frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--ink); aspect-ratio: 9 / 16; max-width: 272px; }
 .video-reel-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
-@media (max-width: 720px) { .video-showcase { grid-template-columns: 1fr; gap: 22px; } .video-reel-frame { max-width: 300px; } }
+.video-reel-tag { display: inline-block; margin-bottom: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-200); }
+.video-reel-cap { margin-top: 10px; font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--ink-200); }
+@media (max-width: 960px) { .video-showcase { grid-template-columns: 1fr; gap: 24px; } .video-reels-grid { max-width: 564px; } }
+@media (max-width: 580px) { .video-reels-grid { grid-template-columns: 1fr; gap: 24px; max-width: 300px; } .video-reel-frame { max-width: 300px; } }
 </style>
 </head>
 <body>
@@ -764,16 +768,30 @@ footer {
       <h2>Short-Form Video &amp; Editing</h2>
       <p class="sec-sub">Paced vertical editing, clean captions, audio leveling, and visual storytelling for Reels and Shorts.</p>
       <div class="video-showcase">
-        <figure class="video-reel-card">
-          <div class="video-reel-frame">
-            <video src="/media/hamtek-editing-showcase.mp4" poster="/media/hamtek-editing-showcase-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="HamTek short-form editing showcase reel"></video>
-          </div>
-          <figcaption style="margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--ink-400)">8s vertical editing reel &middot; 9:16 &middot; tap for sound</figcaption>
-        </figure>
+        <div class="video-reels-grid">
+          <figure class="video-reel-card">
+            <span class="video-reel-tag">Editing Reel</span>
+            <div class="video-reel-frame">
+              <video src="/media/hamtek-editing-showcase.mp4" poster="/media/hamtek-editing-showcase-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="HamTek short-form editing showcase reel"></video>
+            </div>
+            <figcaption class="video-reel-cap">8s vertical editing reel &middot; 9:16 &middot; tap for sound</figcaption>
+          </figure>
+          <figure class="video-reel-card">
+            <span class="video-reel-tag">Explainer / Talking-Head</span>
+            <div class="video-reel-frame">
+              <video src="/media/drg-explainer-s52r.mp4" poster="/media/drg-explainer-s52r-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Dr. Giampapa explainer talking-head reel edited by HamTek"></video>
+            </div>
+            <figcaption class="video-reel-cap">15s explainer / talking-head &middot; 2,524 IG views (9.4&times; median of 269) &middot; tap for sound</figcaption>
+          </figure>
+        </div>
         <div style="max-width:640px">
           <h3>Active Editing Work</h3>
-          <p style="margin:0 0 12px;font-size:16px">Ongoing short-form video editing and visual packaging for an active client channel, alongside short-form gaming video editing.</p>
-          <a class="inline-link" href="mailto:armani@hamtek.dev">Email armani@hamtek.dev for sample cuts &rarr;</a>
+          <p style="margin:0 0 12px;font-size:16px">Ongoing short-form video editing and visual packaging for an active longevity physician channel, alongside short-form gaming video editing.</p>
+          <p style="margin:0 0 14px;font-size:15px;color:var(--ink-200)">Featured sample: <strong>Dr. Giampapa &mdash; &ldquo;One Tank of Gas&rdquo;</strong> (15s talking-head explainer). Reached <strong>2,524 Instagram views</strong> (9.4&times; the channel&rsquo;s 269-view median across the last 50 posts).</p>
+          <div style="display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center">
+            <a class="inline-link" href="https://www.facebook.com/reel/1167434152338015" target="_blank" rel="noopener">Watch live on Facebook Reels &rarr;</a>
+            <a class="inline-link" href="mailto:armani@hamtek.dev">Email armani@hamtek.dev for sample cuts &rarr;</a>
+          </div>
         </div>
       </div>
     </div>
