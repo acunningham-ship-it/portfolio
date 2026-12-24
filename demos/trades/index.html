@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Northside Heating &amp; Plumbing | Concept Demo</title>
+<title>Fluebatten Heating &amp; Plumbing | Concept Demo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,18 +12,18 @@
 {
   "@context": "https://schema.org",
   "@type": "HVACBusiness",
-  "name": "Northside Heating & Plumbing (Concept Demo)",
+  "name": "Fluebatten Heating & Plumbing (Concept Demo)",
   "url": "https://hamtek.dev/",
   "telephone": "+1-555-019-2400",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "100 Sample Main St",
-    "addressLocality": "Northside",
+    "addressLocality": "Millbrook",
     "addressRegion": "XX",
     "postalCode": "00000",
     "addressCountry": "US"
   },
-  "areaServed": ["Northside", "Downtown", "Oak Ridge", "Westgate", "Riverbend", "Cedar Hills"],
+  "areaServed": ["Millbrook", "Downtown", "Oak Ridge", "Westgate", "Riverbend", "Cedar Hills"],
   "openingHours": "Mo-Su 00:00-23:59",
   "priceRange": "$$"
 }
@@ -42,7 +42,6 @@
     --sans: "Inter", -apple-system, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; padding-bottom: 68px; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--cta); outline-offset: 2px; }
@@ -157,14 +156,14 @@
 <body>
 <div class="demo-bar">
   <div class="wrap demo-bar-in">
-    <span><span class="demo-pill">Concept demo</span> Trades ($300 intro)</span>
-    <span class="demo-bar-meta">Sample NAP, reviews, license &amp; photo</span>
+    <span><span class="demo-pill">Concept demo</span> Heating &amp; Plumbing</span>
+    <span class="demo-bar-meta">Demo only · Fictional business, 555 number &amp; sample photo</span>
   </div>
 </div>
 
 <header>
   <div class="wrap head-in">
-    <a class="brand" href="#top">Northside Heating &amp; Plumbing<small>Licensed &amp; Insured · 24/7 Dispatch</small></a>
+    <a class="brand" href="#top">Fluebatten Heating &amp; Plumbing<small>24/7 Dispatch</small></a>
     <nav aria-label="Primary">
       <a class="hide-sm" href="#services">Services</a>
       <a class="hide-sm" href="#areas">Areas</a>
@@ -182,10 +181,10 @@
         <p class="hero-lead">Same-day furnace, AC, and plumbing repairs with upfront written pricing before work begins. Free written estimates on every new system.</p>
         <div class="btn-row">
           <a class="btn-primary" href="tel:+15550192400">Call (555) 019-2400</a>
-          <a class="btn-secondary" href="#quote">Get a quote</a>
+          <a class="btn-secondary" href="#quote" data-job="Heating / AC repair">Get a quote</a>
           <a class="hero-text-link" href="sms:+15550192400">Text us</a>
         </div>
-        <p class="area-note">Serving Northside, Downtown, Oak Ridge, Westgate, Riverbend, and Cedar Hills.</p>
+        <p class="area-note">Serving Millbrook, Downtown, Oak Ridge, Westgate, Riverbend, and Cedar Hills (sample area).</p>
       </div>
       <div class="photo-card">
         <img src="assets/t1_hvac_hero.jpg" alt="Technician inspecting a modern residential furnace">
@@ -216,46 +215,22 @@
         <div class="srv-item">
           <h3>Repair &amp; Diagnostics</h3>
           <p>Furnaces, AC units, water heaters, sump pumps, and clogged drains diagnosed and repaired cleanly on the first visit.</p>
-          <div class="srv-foot"><span class="srv-price">From $89 diagnostic (Sample)</span><a class="srv-cta" href="#quote">Book repair</a></div>
+          <div class="srv-foot"><span class="srv-price">From $89 diagnostic (Sample)</span><a class="srv-cta" href="#quote" data-job="Heating / AC repair">Book repair</a></div>
         </div>
         <div class="srv-item">
           <h3>New System Installation</h3>
           <p>High-efficiency heating, cooling, and tankless water heater installs with written free estimates and full haul-away.</p>
-          <div class="srv-foot"><span class="srv-price">Free written estimate</span><a class="srv-cta" href="#quote">Request estimate</a></div>
+          <div class="srv-foot"><span class="srv-price">Free written estimate</span><a class="srv-cta" href="#quote" data-job="Water heater or install estimate">Request estimate</a></div>
         </div>
         <div class="srv-item">
           <h3>Seasonal Maintenance Plan</h3>
           <p>Spring and fall tune-ups to catch worn parts early, keep warranties active, and prevent surprise winter breakdowns.</p>
-          <div class="srv-foot"><span class="srv-price">From $149/yr (Sample)</span><a class="srv-cta" href="#quote">Join plan</a></div>
+          <div class="srv-foot"><span class="srv-price">From $149/yr (Sample)</span><a class="srv-cta" href="#quote" data-job="Seasonal tune-up">Join plan</a></div>
         </div>
         <div class="srv-item">
           <h3>24/7 Emergency Dispatch</h3>
           <p>After-hours dispatch for no-heat emergencies, failed summer cooling, active pipe leaks, and sewer backups.</p>
           <div class="srv-foot"><span class="srv-price">24/7 live dispatch</span><a class="srv-cta" href="tel:+15550192400">Call now</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <h2 class="sec-h">What customers say <span class="sample-pill">Sample</span></h2>
-      <p class="sec-lead">What homeowners say about us.</p>
-      <div class="review-grid">
-        <div class="rev-item">
-          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote>"Called at 7 AM with no heat. Tech gave a flat quote up front and had the furnace running before lunch."</blockquote>
-          <cite>Marcus R. · Google Review (Sample)</cite>
-        </div>
-        <div class="rev-item">
-          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote>"Honest advice to replace one worn valve instead of pushing a whole new water heater. Rare to find."</blockquote>
-          <cite>Denise T. · Google Review (Sample)</cite>
-        </div>
-        <div class="rev-item">
-          <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <blockquote>"Showed up on time, wore boot covers, fixed the leak under the sink, and left the cabinet spotless."</blockquote>
-          <cite>Kevin P. · Google Review (Sample)</cite>
         </div>
       </div>
     </div>
@@ -267,7 +242,7 @@
       <p class="sec-lead">Same-day dispatch across all six communities below.</p>
       <div class="area-grid">
         <ul class="area-list">
-          <li>Northside</li>
+          <li>Millbrook</li>
           <li>Downtown</li>
           <li>Oak Ridge</li>
           <li>Westgate</li>
@@ -281,16 +256,16 @@
       </div>
       <div class="trust-strip">
         <div>
-          <strong>Licensed &amp; Insured <span class="sample-pill">Sample</span></strong>
-          <span>State HVAC &amp; Plumbing License #48219 · General Liability Carried</span>
+          <strong>License &amp; Insurance Slot</strong>
+          <span>Real license number and liability coverage go here on a live site</span>
         </div>
         <div>
           <strong>Upfront Written Pricing</strong>
           <span>Every repair approved in writing before any tool comes out</span>
         </div>
         <div>
-          <strong>Workmanship Guarantee <span class="sample-pill">Sample</span></strong>
-          <span>1-year labor guarantee on completed repairs and installs</span>
+          <strong>Warranty Terms Slot</strong>
+          <span>Real written labor coverage goes here on a live site</span>
         </div>
       </div>
     </div>
@@ -301,7 +276,7 @@
       <div id="quote">
         <h2 class="sec-h">Request a quick quote</h2>
         <p class="sec-lead" style="margin-bottom:18px">Three fields only. Fast callback during business hours.</p>
-        <form class="quote-form" onsubmit="event.preventDefault(); document.getElementById('q-status').textContent='Demo form only. Live builds text or email the owner directly.';">
+        <form class="quote-form" id="qForm" novalidate>
           <div class="field">
             <label for="job">What do you need help with?</label>
             <select id="job" name="job">
@@ -316,12 +291,35 @@
             <input id="zip" name="zip" type="text" placeholder="e.g. Oak Ridge">
           </div>
           <div class="field">
-            <label for="reach">Phone number or email</label>
-            <input id="reach" name="reach" type="text" placeholder="(555) 000-0000">
+            <label for="reach">Phone number or email *</label>
+            <input id="reach" name="reach" type="text" required placeholder="(555) 000-0000">
+            <p id="q-err" role="alert" style="margin:6px 0 0;color:#9a3412;font-size:0.86rem;font-weight:600;display:none;"></p>
           </div>
           <button class="btn-primary" type="submit">Send quote request</button>
-          <p class="form-note" id="q-status">Concept demo form. No data is transmitted.</p>
+          <p class="form-note" id="q-status">This is a demo, so nothing is sent or saved.</p>
         </form>
+        <script>
+        document.getElementById('qForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const reach = document.getElementById('reach').value.trim();
+          const err = document.getElementById('q-err');
+          const st = document.getElementById('q-status');
+          if (!reach) {
+            err.textContent = 'Please enter a phone number or email address.';
+            err.style.display = 'block';
+            document.getElementById('reach').focus();
+            return;
+          }
+          err.style.display = 'none';
+          st.textContent = 'This is a demo, so nothing was sent.';
+        });
+        document.addEventListener('click', (e) => {
+          const a = e.target.closest('a[data-job]');
+          if (!a) return;
+          const sel = document.getElementById('job');
+          if (sel) sel.value = a.dataset.job;
+        });
+        </script>
       </div>
       <div>
         <h2 class="sec-h">Common questions</h2>
@@ -336,7 +334,7 @@
           </div>
           <div class="faq-row">
             <h3>Which towns do you cover?</h3>
-            <p>We serve Northside, Downtown, Oak Ridge, Westgate, Riverbend, and Cedar Hills with same-day dispatch.</p>
+            <p>We serve Millbrook, Downtown, Oak Ridge, Westgate, Riverbend, and Cedar Hills with same-day dispatch.</p>
           </div>
         </div>
       </div>
@@ -349,12 +347,12 @@
     <div class="foot-top">
       <div>
         <h2>Want this for your business? $0 until you approve the preview.</h2>
-        <p class="foot-terms">$300 intro site (first 3 clients, then $499) · 1 revision round · optional $39/mo care.</p>
+        <p class="foot-terms">$149 site fix, or $499 full website ($300 for my first 3 clients, includes 3 free months of Website Care) · $0 until you approve.</p>
       </div>
-      <a class="btn-primary" href="https://hamtek.dev/#contact">Get a free preview</a>
+      <a class="btn-primary" href="https://hamtek.dev/website#wc-form">Get a free preview</a>
     </div>
     <div class="foot-nap">
-      <span>© 2026 Northside Heating &amp; Plumbing (Concept Demo) · 100 Sample Main St · (555) 019-2400 · Mon-Sat 7 AM-6 PM, 24/7 Emergency</span>
+      <span>Demo by HamTek. Not a real HVAC or plumbing company. Fluebatten Heating &amp; Plumbing · 100 Sample Main St · (555) 019-2400 · Mon-Sat 7 AM-6 PM, 24/7 Emergency</span>
       <span>Built by <a href="https://hamtek.dev/">HamTek</a></span>
     </div>
   </div>
