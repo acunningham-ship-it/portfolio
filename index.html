@@ -581,15 +581,15 @@ footer {
   .lead { font-size: 17px; margin-bottom: 24px; }
   .phone-frame { max-width: 244px; }
 }
-.video-showcase { display: grid; grid-template-columns: minmax(0, 564px) minmax(0, 1fr); gap: 32px; align-items: start; border-top: 2px solid var(--ink); padding-top: 24px; }
-.video-reels-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.video-showcase { display: flex; flex-direction: column; gap: 28px; align-items: stretch; border-top: 2px solid var(--ink); padding-top: 24px; }
+.video-reels-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 272px)); gap: 24px; align-items: start; }
 .video-reel-card { margin: 0; }
 .video-reel-frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--ink); aspect-ratio: 9 / 16; max-width: 272px; }
 .video-reel-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .video-reel-tag { display: inline-block; margin-bottom: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-200); }
 .video-reel-cap { margin-top: 10px; font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--ink-200); }
-@media (max-width: 960px) { .video-showcase { grid-template-columns: 1fr; gap: 24px; } .video-reels-grid { max-width: 564px; } }
-@media (max-width: 580px) { .video-reels-grid { grid-template-columns: 1fr; gap: 24px; max-width: 300px; } .video-reel-frame { max-width: 300px; } }
+@media (max-width: 960px) { .video-reels-grid { grid-template-columns: repeat(2, minmax(0, 272px)); } }
+@media (max-width: 640px) { .video-reels-grid { grid-template-columns: 1fr; gap: 24px; max-width: 300px; } .video-reel-frame { max-width: 300px; } }
 </style>
 </head>
 <body>
@@ -783,12 +783,20 @@ footer {
             </div>
             <figcaption class="video-reel-cap">15s talking-head explainer &middot; 2,524 Instagram views &middot; tap for sound</figcaption>
           </figure>
+          <figure class="video-reel-card">
+            <span class="video-reel-tag">Stream-Style Clip &middot; Own Footage</span>
+            <div class="video-reel-frame">
+              <video src="/media/sample-stream-clip-bedwars.mp4" poster="/media/sample-stream-clip-bedwars-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="24s vertical stream-style gaming clip edited from our own footage"></video>
+            </div>
+            <figcaption class="video-reel-cap">24s vertical stream-style clip &middot; own footage (not a client) &middot; <a class="inline-link" style="min-height:auto;padding:0" href="/samples/stream-clip/">Direct link &rarr;</a></figcaption>
+          </figure>
         </div>
         <div style="max-width:640px">
           <h3>Active Editing Work</h3>
           <p style="margin:0 0 12px;font-size:16px">Ongoing short-form video editing and visual packaging for an active client channel, alongside short-form gaming video editing.</p>
           <p style="margin:0 0 14px;font-size:15px;color:var(--ink-200)">Featured sample: 15s talking-head explainer for an active client channel, reaching <strong>2,524 Instagram views</strong>.</p>
           <div style="display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center">
+            <a class="inline-link" href="/samples/stream-clip/">Watch stream-style clip sample (own footage) &rarr;</a>
             <a class="inline-link" href="mailto:armani@hamtek.dev">Email armani@hamtek.dev for sample cuts &rarr;</a>
           </div>
         </div>
